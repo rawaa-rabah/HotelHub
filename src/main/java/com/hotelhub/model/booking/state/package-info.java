@@ -1,0 +1,1 @@
+package com.hotelhub.model.booking.state;
