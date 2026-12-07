@@ -1,6 +1,4 @@
 # HotelHub
-Hotel Management System - Advanced Java Project
-# HotelHub
 
 ## Project Description
 
