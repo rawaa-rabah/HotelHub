@@ -13,7 +13,6 @@ import com.hotelhub.model.value.DateRange;
 import com.hotelhub.model.value.Money;
 import com.hotelhub.notification.BookingEvent;
 import com.hotelhub.notification.BookingEventPublisher;
-import com.hotelhub.notification.BookingEventType;
 import com.hotelhub.payment.PaymentReceipt;
 import com.hotelhub.payment.PaymentService;
 import com.hotelhub.pricing.PricingService;
